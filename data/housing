@@ -1,0 +1,11 @@
+bedrooms,bathrooms,square_feet,lot_size,year_built,age,garage_spaces,flooring_type,kitchen_type,air_conditioning,heating,country,state,city,zip_code,neighborhood,distance_to_city_center,price
+5,5.7,3989,0.21,1984,41,2,Carpet,Modern,Window,Electric,USA,Texas,Houston,25070,Riverside,14.7,563115.0
+2,2.1,1742,0.12,1979,46,2,Tile,Modern,Central,Electric,Canada,Quebec,Montreal,19106,Suburb,12.5,272328.0
+3,2.6,1749,0.44,2010,15,2,Laminate,Modern,Central,Central,Canada,British Columbia,Vancouver,10559,Old Town,4.4,374798.0
+3,2.6,4061,0.92,2002,23,1,Hardwood,Modern,Window,Electric,USA,California,San Francisco,73497,Suburb,25.7,539634.0
+1,1.1,1978,1.1,1977,48,0,Tile,Open,Central,Electric,Canada,Ontario,Hamilton,17590,Old Town,25.2,183062.0
+6,6.9,4847,1.26,1982,43,2,Tile,Open,Central,Central,USA,California,Los Angeles,43604,Old Town,27.0,869162.0
+1,1.2,1528,0.61,2022,3,1,Hardwood,Compact,Window,Electric,USA,New York,Buffalo,26198,Suburb,7.1,209806.0
+2,2.7,2352,1.01,1965,60,1,Laminate,Traditional,Central,Gas,UK,Wales,Cardiff,86715,Old Town,19.7,308447.0
+3,2.9,3125,1.19,2018,7,3,Tile,Compact,Central,Gas,USA,New York,New York City,43094,Uptown,22.5,427792.0
+4,4.6,3812,0.34,2000,25,1,Carpet,Open,Window,Electric,UK,Scotland,Edinburgh,98120,Old Town,17.9,491828.0
